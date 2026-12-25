@@ -1,29 +1,38 @@
-# Seatmate — Releases
+<a href="https://seatmate-site.vercel.app"><img src="images/seatmate.jpg" alt="Nobody should study alone. Seatmate, with Ella smiling and waving."></a>
 
-**Seatmate** is an offline study companion for Filipino students. Track your quizzes, subjects, grades, and notes while **Ella** — your seatmate — cheers you on in natural Taglish. No account, no internet, no ads. Your data never leaves your phone.
+# Seatmate
 
-> 🌐 **Website:** [seatmate-site.vercel.app](https://seatmate-site.vercel.app) — this repo hosts the official app downloads.
+Seatmate is a study companion for Filipino students. It keeps your quizzes, grades and notes in one place, and Ella keeps you company while you study. It's free, it needs no account, and it works without internet.
 
-## 📲 Download
+**[Download Seatmate for Android](https://github.com/OfficialSage26/Seatmate-releases/releases/latest/download/Seatmate.apk)** or see it first on [the website](https://seatmate-site.vercel.app).
 
-**[⇩ Download the latest APK](https://github.com/OfficialSage26/Seatmate-releases/releases/latest/download/Seatmate.apk)** (~123 MB)
+<p>
+  <img src="images/home.webp" width="32%" alt="Home: Ella talks about the next quiz">
+  <img src="images/subjects.webp" width="32%" alt="Subjects: averages, targets and the score needed next">
+  <img src="images/notes.webp" width="32%" alt="Notes: colored paper that matches each subject">
+</p>
 
-Or browse all versions on the [Releases page](https://github.com/OfficialSage26/Seatmate-releases/releases).
+## What it does
 
-## Installing
+- **Reminders.** Add a quiz once. Ella reminds you two days before, the day before, and around 6 AM on quiz day.
+- **Grades.** See your average in each subject, set a target, and know the score you need next.
+- **Notes.** Write them by subject. They save while you type.
+- **Streak.** One missed day a week counts as a rest day.
 
-Seatmate isn't on the Play Store yet, so Android will ask you to allow installing apps from your browser the first time — that's standard for directly-distributed apps.
+## How to install it
 
-1. Download the APK above on your Android phone.
-2. Open it. If prompted, tap **Settings → Allow from this source**.
-3. Tap **Install**. Tapos! Ella's waiting for you. 👋
+You need a phone with Android 7.0 or later. Seatmate isn't on the Play Store yet, so you install it yourself.
 
-**Requirements:** Android 7.0 or newer.
+1. Open this page on your phone and download the app.
+2. Open the file. Android asks if your browser may install apps. Allow it.
+3. Tap Install, then Open.
 
-## Privacy
+Already have Seatmate? Install the new version over it, and your quizzes and notes stay.
 
-Everything is stored locally on your device — no account, no cloud, no analytics, zero data uploaded.
+## Your data
 
----
+Seatmate keeps everything on your phone and never uploads it. There are no ads. If Google backup is on, Android may keep a copy in your own Google account.
 
-*Made in the Philippines, fueled by kape at pag-asa ☕*
+You'll find older versions on the [Releases page](https://github.com/OfficialSage26/Seatmate-releases/releases).
+
+Made in the Philippines.
